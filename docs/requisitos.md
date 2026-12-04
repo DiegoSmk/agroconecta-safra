@@ -6,8 +6,8 @@
 |---|---|---|
 | RF01 | Receber a leitura de umidade e temperatura de um talhão | Implementado |
 | RF02 | Rejeitar leituras de umidade fora da faixa de 0 a 100% | Implementado |
-| RF03 | Classificar o talhão em normal, atenção ou crítico | Planejado |
-| RF04 | Gerar recomendação de irrigação a partir da classificação | Planejado |
+| RF03 | Classificar o talhão em normal, atenção ou crítico | Implementado |
+| RF04 | Gerar recomendação de irrigação a partir da classificação | Implementado |
 | RF05 | Emitir relatório diário por talhão | Planejado |
 
 ## Requisitos não funcionais
